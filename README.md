@@ -1,1 +1,1 @@
-# pollinator-observation-routine
+A private, static field-note page with a practical, non-invasive pollinator observation routine. It emphasizes consistent time, patches and duration; recording context and uncertainty; and keeping distance without handling insects. No external claims about observations are made.
